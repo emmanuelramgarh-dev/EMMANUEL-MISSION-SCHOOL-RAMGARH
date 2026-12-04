@@ -1,0 +1,6 @@
+{
+  "name": "Emmanuel Mission Portal",
+  "description": "Official Android WebView portal for Emmanuel Mission School with pull-to-refresh, file uploads, offline recovery, and PDF circular downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

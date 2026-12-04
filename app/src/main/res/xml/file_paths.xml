@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="portal_external_downloads"
+        path="Download/PortalFiles/" />
+    <files-path
+        name="portal_internal_downloads"
+        path="PortalFiles/" />
+</paths>
